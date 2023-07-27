@@ -1,18 +1,18 @@
 **_SpringDataJPA_** is used for implementing ORM module in spring framework. 
 Inorder to implement it, we need to create spring starter application with the dependencies spring web, spring jpa, lombok, driver class required for the respective database we use. In application.properties file, we need to ad the required datasource configurations. For example the following configurations for MySQL database.
 
-`spring.jpa.hibernate.ddl-auto = update
+`spring.jpa.hibernate.ddl-auto = update`
 
-spring.datasource.url = jdbc:mysql://localhost:3306/studentdb
+`spring.datasource.url = jdbc:mysql://localhost:3306/studentdb`
 
-spring.datasource.username= root
+`spring.datasource.username= root`
 
-spring.datasource.password = mysql123
+`spring.datasource.password = mysql123`
 
-spring.datasource.driver-class-name = com.mysql.jdbc.Driver
+`spring.datasource.driver-class-name = com.mysql.jdbc.Driver`
 
-spring.jpa.show-sql = true
-`
+`spring.jpa.show-sql = true`
+
 1. spring.jpa.hibernate.ddl-autp = update property is used to map the entities with the relations. Whatever the changes we do to the entities, that will be reflected to the relation or a table.
 2. We can create the entity and start the application, the created entity will create the database table with the entity name in the database given in the data source details.
 3. Following are the various annotations we use
